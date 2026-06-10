@@ -63,7 +63,8 @@ streamlit run app.py
 ## 📷 Project Preview
 
 <img width="777" height="452" alt="image" src="https://github.com/user-attachments/assets/a2425b41-11a9-44cb-826d-62be69155db5" />
-<img width="777" height="452" alt="image" src="https://github.com/user-attachments/assets/ccdcf472-c922-4851-a73a-44dc9c127311" />
+<img width="1528" height="860" alt="image" src="https://github.com/user-attachments/assets/0ab8f851-a789-44de-86dd-3196407c7358" />
+
 
 
 ## 🎯 Purpose
